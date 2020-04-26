@@ -1,4 +1,4 @@
-## header and source prefix
+## header and source prefix template
 
 ex)<br>
 //////////////////////////////////////////////////<br>
