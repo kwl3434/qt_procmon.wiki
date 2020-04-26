@@ -1,14 +1,15 @@
 ex)<br>
 issue name#issue num
-<br>
-[Purpose]
+<br><br>
+[Purpose]<br>
 print helloworld
-<br>
-[Changes]
+<br><br>
+[Changes]<br>
 Add print helloworld
-<br>
-[test step]
+<br><br>
+[test step]<br>
 test os - win7 x86, win10 x64 (App verifier on)
+<br><br>
 1. ~~~
 2. ~~~
 3. ~~~
