@@ -1,4 +1,4 @@
-Welcome to the qt_pocmon wiki!
+Welcome to the qt_procmon wiki!
 
 ## Spec
 * [qt_procmon spec](https://github.com/kwl3434/qt_procmon/wiki/spec)
