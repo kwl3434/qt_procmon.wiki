@@ -13,4 +13,4 @@ Linux
 Ubuntu 16.04 LTS (x86/x64)
 
 qt version 
-
+QT 5.13.2
