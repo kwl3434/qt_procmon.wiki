@@ -10,6 +10,6 @@ Add print helloworld
 [test step]<br>
 test os - win7 x86, win10 x64 (App verifier on)
 <br><br>
-1. ~~~
-2. ~~~
-3. ~~~
+1. run test.exe
+2. get helloworld log
+3. open helloworld log
