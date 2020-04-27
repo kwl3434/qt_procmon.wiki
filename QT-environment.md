@@ -17,6 +17,6 @@ PreInstallation
 ![](https://github.com/kwl3434/qt_procmon/blob/master/images/qt%20install%20images/10.PNG)
 ![](https://github.com/kwl3434/qt_procmon/blob/master/images/qt%20install%20images/11.PNG)
 ![](https://github.com/kwl3434/qt_procmon/blob/master/images/qt%20install%20images/12.PNG)
-![](https://github.com/kwl3434/qt_procmon/blob/master/images/qt%20install%20images/13.PNG)
 
 ### QT Option Setup
+![](https://github.com/kwl3434/qt_procmon/blob/master/images/qt%20install%20images/13.PNG)
