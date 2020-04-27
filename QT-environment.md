@@ -5,3 +5,10 @@ PreInstallation
 4. Windbg : text
 
 ### QT Creator 5.14.2 Install
+![](https://github.com/kwl3434/qt_procmon/blob/master/images/qt%20install%20images/1.PNG)
+![](https://github.com/kwl3434/qt_procmon/blob/master/images/qt%20install%20images/2.PNG)
+![](https://github.com/kwl3434/qt_procmon/blob/master/images/qt%20install%20images/3.PNG)
+![](https://github.com/kwl3434/qt_procmon/blob/master/images/qt%20install%20images/4.PNG)
+![](https://github.com/kwl3434/qt_procmon/blob/master/images/qt%20install%20images/5.PNG)
+![](https://github.com/kwl3434/qt_procmon/blob/master/images/qt%20install%20images/6.PNG)
+![](https://github.com/kwl3434/qt_procmon/blob/master/images/qt%20install%20images/7.PNG)
