@@ -6,3 +6,8 @@ $sudo apt-get install build-essential
 ```
 
 [QT(5.14.2) Link](http://ftp.jaist.ac.jp/pub/qtproject/archive/qt/5.14/5.14.2/)
+
+
+```
+export PATH=/Qt5.14.2/5.14.2/gcc_64/bin/:/Qt5.14.2/Tools/QtCreator/bin/:$PATH
+```
