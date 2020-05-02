@@ -22,4 +22,4 @@ Welcome to the qt_procmon wiki!
 * [Commit log template](https://github.com/kwl3434/qt_procmon/wiki/Commit-log-template)
 
 ## Development environment
-* [QT-environment](https://github.com/kwl3434/qt_procmon/wiki/QT-environment)
+* [QT-Windows-environment](https://github.com/kwl3434/qt_procmon/wiki/QT-Windows-environment)
