@@ -9,5 +9,9 @@ $sudo apt-get install build-essential
 
 
 ```
+$vi ~/.bashrc
+#add line
 export PATH=/Qt5.14.2/5.14.2/gcc_64/bin/:/Qt5.14.2/Tools/QtCreator/bin/:$PATH
+
+$source ~/.bashrc
 ```
