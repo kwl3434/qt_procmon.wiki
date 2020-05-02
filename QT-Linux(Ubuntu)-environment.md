@@ -20,4 +20,6 @@ $ qmake -version
 QMake version 3.1
 Using Qt version 5.14.2 in /Qt5.14.2/5.14.2/gcc_64/lib
 
+# apt-get install qtbase5-dev
+# apt-get install qtdeclarative5-dev
 ```
