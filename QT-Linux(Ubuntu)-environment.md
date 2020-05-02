@@ -14,4 +14,10 @@ $vi ~/.bashrc
 export PATH=/Qt5.14.2/5.14.2/gcc_64/bin/:/Qt5.14.2/Tools/QtCreator/bin/:$PATH
 
 $source ~/.bashrc
+$sudo reboot
+
+$ qmake -version
+QMake version 3.1
+Using Qt version 5.14.2 in /Qt5.14.2/5.14.2/gcc_64/lib
+
 ```
