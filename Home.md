@@ -23,3 +23,4 @@ Welcome to the qt_procmon wiki!
 
 ## Development environment
 * [QT-Windows-environment](https://github.com/kwl3434/qt_procmon/wiki/QT-Windows-environment)
+* [QT-Linux(Ubuntu)-environment](https://github.com/kwl3434/qt_procmon/wiki/QT-Linux(Ubuntu)-environment)
