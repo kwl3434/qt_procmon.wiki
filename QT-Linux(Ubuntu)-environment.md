@@ -7,6 +7,8 @@ $sudo apt-get install build-essential
 
 [QT(5.14.2) Link](http://ftp.jaist.ac.jp/pub/qtproject/archive/qt/5.14/5.14.2/)
 
+Qt installer Path Vm shared <br>
+
 ![Vm shared](https://github.com/kwl3434/qt_procmon/blob/master/images/ubuntu%20qt%20images/share.PNG)
 ![Vm shared](https://github.com/kwl3434/qt_procmon/blob/master/images/ubuntu%20qt%20images/share2.PNG)
 
