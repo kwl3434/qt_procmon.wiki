@@ -11,7 +11,19 @@ CMake suite maintained and supported by Kitware (kitware.com/cmake).
 
 # apt-get install ninja-build
 ```
-
+### CMakeList Tree
+```
+...
+└── Src
+    ├── build_all_Debug.sh
+    ├── build_all_Release.sh
+    ├── CMakeLists.txt
+    └── helloworld
+        ├── CMakeLists.txt
+        ├── helloworld_Debug.sh
+        ├── helloworld_Release.sh
+        └── qt-main.cpp
+```
 
 
 
