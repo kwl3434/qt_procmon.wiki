@@ -7,6 +7,15 @@ $sudo apt-get install build-essential
 
 [QT(5.14.2) Link](http://ftp.jaist.ac.jp/pub/qtproject/archive/qt/5.14/5.14.2/)
 
+![Vm shared](https://github.com/kwl3434/qt_procmon/blob/master/images/ubuntu%20qt%20images/share.PNG)
+![Vm shared](https://github.com/kwl3434/qt_procmon/blob/master/images/ubuntu%20qt%20images/share2.PNG)
+
+![Ubuntu Qt Install 1](https://github.com/kwl3434/qt_procmon/blob/master/images/ubuntu%20qt%20images/ubuntu%20qt.PNG)
+![Ubuntu Qt Install 2](https://github.com/kwl3434/qt_procmon/blob/master/images/ubuntu%20qt%20images/ubuntu%20qt2.PNG)
+![Ubuntu Qt Install 3](https://github.com/kwl3434/qt_procmon/blob/master/images/ubuntu%20qt%20images/ubuntu%20qt3.PNG)
+![Ubuntu Qt Install 4](https://github.com/kwl3434/qt_procmon/blob/master/images/ubuntu%20qt%20images/ubuntu%20qt4.PNG)
+![Ubuntu Qt Install 5](https://github.com/kwl3434/qt_procmon/blob/master/images/ubuntu%20qt%20images/ubuntu%20qt5.PNG)
+![Ubuntu Qt Install 6](https://github.com/kwl3434/qt_procmon/blob/master/images/ubuntu%20qt%20images/ubuntu%20qt6.PNG)
 
 ```
 $vi ~/.bashrc
