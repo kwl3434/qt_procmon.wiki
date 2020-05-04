@@ -28,3 +28,8 @@ CMake suite maintained and supported by Kitware (kitware.com/cmake).
 
 
 ## Windows
+Add to Windows PATH Environment
+```
+C:\Qt\5.14.2\msvc2017_64\bin
+C:\Qt\5.14.2\msvc2017\bin
+```
