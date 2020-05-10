@@ -2,7 +2,7 @@ PreInstallation
 1. Visual Studio 2017 : [다운로드](https://my.visualstudio.com/Downloadsq=visual%20studio%202017&wt.mc_id=o~msft~vscom~older-downloads)
 2. QT Library
 3. QT Creator 5.14.2 [IDE] : [다운로드](https://download.qt.io/archive/qt/5.14/5.14.2/qt-opensource-windows-x86-5.14.2.exe)
-## 오프라인 [다운로드](https://www.qt.io/offline-installers)
+   * 오프라인 [다운로드](https://www.qt.io/offline-installers)
 
 4. Windbg : text
 
